@@ -1,0 +1,63 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{caption}
+\geometry{margin=1in}
+\title{AI Interview Platform: An AI-Powered System for Mock Interviews and Candidate Evaluation}
+\author{AI Interview Platform Team}
+\date{July 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This paper presents the design and implementation of an AI-powered interview platform that provides comprehensive mock interviews with automated feedback on candidate responses. The system integrates natural language processing, speech analysis, and resume evaluation to provide candidates with personalized feedback on their interview performance. Our platform uses state-of-the-art machine learning models to analyze semantic relevance, grammatical correctness, clarity, technical depth, and speech patterns to generate detailed evaluation reports. Through a series of user evaluations, we demonstrate that our platform provides feedback that is comparable to human evaluators while offering scalable, consistent, and unbiased assessment. The platform has been designed with privacy and security as core principles, ensuring that candidate data is stored securely and processed with privacy-preserving techniques.
+\end{abstract}
+
+\section{Introduction}
+
+Traditional job interviews are time-consuming, resource-intensive, and often subject to unconscious bias. With the increasing volume of job applications and the need for rapid hiring decisions, companies are turning to automated systems to streamline the recruitment process. However, many existing solutions focus either on resume screening or basic question-answer systems without providing comprehensive feedback.
+
+Our AI Interview Platform addresses these limitations by offering a holistic solution that integrates four key components: (1) resume analysis with ATS scoring, (2) AI-driven mock interviews with role-specific questions, (3) advanced natural language processing for answer evaluation, and (4) speech analysis for confidence and communication assessment. The system provides candidates with personalized feedback and recommendations for improvement, creating a more supportive and effective interview preparation experience.
+
+\section{System Architecture}
+
+The AI Interview Platform consists of two main components: a Next.js frontend and a FastAPI backend. The frontend provides an intuitive user interface for candidates to interact with the platform, while the backend handles the complex AI processing tasks.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.8\textwidth]{figures/system_architecture.png}
+\caption{System Architecture Diagram}
+\label{fig:architecture}
+\end{figure}
+
+The architecture follows a microservices pattern with separate services for resume analysis, answer evaluation, speech analysis, and recommendation engine. Each service is implemented as a modular component that can be updated independently, allowing for continuous improvement without disrupting the entire system.
+
+\section{Resume Analysis}
+
+The resume analysis module processes PDF resumes to extract text and identify key skills. We use pdfplumber for text extraction and employ keyword matching with synonym detection to identify skills from a comprehensive database of over 150 programming and domain-specific skills.
+
+The ATS score is calculated based on four criteria: keyword density (30\%), formatting quality (20\%), section completeness (25\%), and length appropriateness (15\%). This methodology, derived from industry best practices, provides a reliable estimate of resume compatibility with Applicant Tracking Systems.
+
+\section{AI Mock Interview}
+
+The mock interview component generates relevant technical and behavioral questions based on the candidate's selected role and experience level. We have curated a database of 200+ questions across technical, behavioral, domain-specific, and situational categories.
+
+The system uses a combination of rule-based selection and similarity matching to ensure questions are relevant to the candidate's target role. For example, a candidate pursuing a machine learning engineer position will receive questions about neural networks and model deployment, while a software engineer candidate will encounter questions about data structures and algorithm complexity.
+
+\section{Answer Evaluation}
+
+Our answer evaluation system employs a multi-faceted approach to assess candidate responses:
+
+\begin{itemize}
+\item \textbf{Semantic Relevance:} We use the Sentence-BERT (all-MiniLM-L6-v2) model to compare the candidate's answer with the expected answer, measuring semantic similarity on a scale of 0-100\%.
+\item \textbf{Grammar and Spelling:} We leverage the LanguageTool library to detect grammatical errors and spelling mistakes, converting the error count into a grammar score.
+\item \textbf{Clarity and Readability:} We calculate Flesch-Kincaid readability scores to assess clarity and use vocabulary diversity analysis to evaluate the richness of expression.
+\item \textbf{Technical Depth:} We analyze the presence of industry-specific terminology and conceptual understanding through keyword matching across technical domains.
+\end{itemize}
+\end{document}

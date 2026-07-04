@@ -1,0 +1,30 @@
+{
+  "Programming": [
+    "Python", "Java", "JavaScript", "C++", "C#", "Go", "Ruby", "PHP", "Swift", "Kotlin",
+    "R", "TypeScript", "Dart", "Scala", "Rust", "Perl", "Haskell", "Elixir", "Clojure"
+  ],
+  "Data Science": [
+    "Machine Learning", "Statistics", "Data Analysis", "Data Visualization", "Big Data",
+    "TensorFlow", "PyTorch", "Pandas", "NumPy", "Scikit-learn", "Keras", "XGBoost",
+    "LightGBM", "Hadoop", "Spark", "Kafka", "Tableau", "Power BI", "Matplotlib",
+    "Seaborn", "Plotly", "SQL", "NoSQL", "MongoDB", "PostgreSQL", "MySQL", "Oracle", "Redis"
+  ],
+  "DevOps": [
+    "Docker", "Kubernetes", "AWS", "Azure", "Google Cloud", "CI/CD", "Jenkins",
+    "GitHub Actions", "GitLab CI", "Terraform", "Ansible", "Puppet", "Chef",
+    "Monitoring", "Logging", "Prometheus", "Grafana", "ELK Stack", "Splunk", "Docker Compose",
+    "Linux", "Shell Scripting", "Network Security", "Cloud Architecture", "Serverless"
+  ],
+  "Soft Skills": [
+    "Communication", "Leadership", "Teamwork", "Problem Solving", "Time Management",
+    "Critical Thinking", "Adaptability", "Creativity", "Emotional Intelligence",
+    "Negotiation", "Conflict Resolution", "Public Speaking", "Presentation Skills",
+    "Active Listening", "Empathy", "Mentoring", "Coaching", "Project Management",
+    "Agile", "Scrum", "Kanban", "Stakeholder Management", "Client Relations"
+  ],
+  "Domain-specific": [
+    "Healthcare", "Finance", "E-commerce", "Social Media", "Gaming", "Education",
+    "Automotive", "Agriculture", "Manufacturing", "Energy", "Telecom", "Retail",
+    "Hospitality", "Travel", "Real Estate", "Legal", "Government", "Nonprofit"
+  ]
+}

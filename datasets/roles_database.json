@@ -1,0 +1,70 @@
+[
+  {
+    "role": "Software Engineer",
+    "required_skills": [
+      "Python", "Java", "JavaScript", "SQL", "Git", "Docker", "Linux", "REST APIs",
+      "Data Structures", "Algorithms", "OOP", "API Design", "Testing", "CI/CD"
+    ],
+    "salary_range": "$80,000 - $120,000",
+    "experience_level": "Entry to Mid-level"
+  },
+  {
+    "role": "Data Scientist",
+    "required_skills": [
+      "Python", "R", "SQL", "Machine Learning", "Statistics", "TensorFlow", "Pandas",
+      "NumPy", "Jupyter", "Data Visualization", "Big Data", "Spark", "Hadoop", "Scikit-learn"
+    ],
+    "salary_range": "$90,000 - $140,000",
+    "experience_level": "Mid-level"
+  },
+  {
+    "role": "Product Manager",
+    "required_skills": [
+      "Agile", "Scrum", "User Stories", "Roadmapping", "Market Research",
+      "Competitive Analysis", "Communication", "Leadership", "Stakeholder Management",
+      "Project Management", "Data-Driven Decision Making", "Business Acumen", "Technical Understanding"
+    ],
+    "salary_range": "$95,000 - $150,000",
+    "experience_level": "Mid to Senior"
+  },
+  {
+    "role": "DevOps Engineer",
+    "required_skills": [
+      "AWS", "Azure", "Docker", "Kubernetes", "CI/CD", "Terraform", "Jenkins",
+      "Linux", "Monitoring", "Logging", "Infrastructure as Code", "Cloud Architecture",
+      "Security", "Networking", "Scripting", "Microservices"
+    ],
+    "salary_range": "$95,000 - $150,000",
+    "experience_level": "Mid to Senior"
+  },
+  {
+    "role": "UI/UX Designer",
+    "required_skills": [
+      "Figma", "Sketch", "Adobe XD", "User Research", "Wireframing", "Prototyping",
+      "User Testing", "Experience Design", "Interaction Design", "Visual Design",
+      "Responsive Design", "Accessibility", "Design Systems", "Handoff", "Jira", "Confluence"
+    ],
+    "salary_range": "$70,000 - $110,000",
+    "experience_level": "Entry to Mid-level"
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "required_skills": [
+      "Python", "TensorFlow", "PyTorch", "Scikit-learn", "SQL", "Data Cleaning",
+      "Model Deployment", "CI/CD", "Docker", "Kubernetes", "AWS", "ML Ops", "Big Data",
+      "Data Engineering", "Natural Language Processing", "Computer Vision", "Feature Engineering"
+    ],
+    "salary_range": "$100,000 - $160,000",
+    "experience_level": "Mid to Senior"
+  },
+  {
+    "role": "Full Stack Developer",
+    "required_skills": [
+      "JavaScript", "React", "Node.js", "Python", "Java", "SQL", "NoSQL", "REST APIs",
+      "GraphQL", "HTML", "CSS", "Responsive Design", "Testing", "CI/CD", "Docker",
+      "Git", "Web Security", "Performance Optimization"
+    ],
+    "salary_range": "$85,000 - $125,000",
+    "experience_level": "Entry to Mid-level"
+  }
+]

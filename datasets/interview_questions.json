@@ -1,0 +1,76 @@
+{
+  "Technical": [
+    {
+      "question": "Explain the difference between a stack and a queue.",
+      "category": "Technical",
+      "difficulty": "easy",
+      "expected_answer": "A stack is a LIFO (Last In, First Out) data structure, while a queue is a FIFO (First In, First Out) data structure. In a stack, the last element added is the first one removed, whereas in a queue, the first element added is the first one removed."
+    },
+    {
+      "question": "What is time complexity and why is it important in algorithm design?",
+      "category": "Technical",
+      "difficulty": "medium",
+      "expected_answer": "Time complexity measures the amount of time an algorithm takes to run as a function of the length of the input. It's important because it helps us evaluate and compare the efficiency of algorithms, especially as input size grows. Common time complexities include O(1), O(log n), O(n), O(n log n), and O(n^2)."
+    },
+    {
+      "question": "How would you design a scalable REST API for a social media platform?",
+      "category": "Technical",
+      "difficulty": "hard",
+      "expected_answer": "To design a scalable REST API: 1) Use microservices architecture to separate concerns, 2) Implement caching with Redis/Memcached, 3) Use a database sharding strategy for large datasets, 4) Implement rate limiting and authentication, 5) Use asynchronous processing with message queues for heavy operations, 6) Implement load balancing with multiple servers, 7) Optimize database queries and use indexing, 8) Use API versioning for backward compatibility, 9) Monitor performance and implement health checks, 10) Design for high availability with redundancy across multiple regions."
+    }
+  ],
+  "Behavioral": [
+    {
+      "question": "Tell me about a time when you had a conflict with a team member. How did you resolve it?",
+      "category": "Behavioral",
+      "difficulty": "easy",
+      "expected_answer": "I had a disagreement with a teammate about the design approach for a feature. I scheduled a meeting to discuss our perspectives and listened to understand their reasoning. We both presented our ideas and identified the pros and cons of each approach. We compromised by combining elements of both solutions, which resulted in a better final design. I learned to value different perspectives and approach conflicts as opportunities for improvement."
+    },
+    {
+      "question": "Describe a situation where you had to meet a tight deadline. What did you do?",
+      "category": "Behavioral",
+      "difficulty": "medium",
+      "expected_answer": "Our team was tasked with delivering a critical feature two weeks ahead of schedule. I broke down the project into smaller tasks, prioritized based on dependencies, and assigned work based on team strengths. I held daily stand-ups to track progress and removed blockers immediately. I communicated proactively with stakeholders about progress and risks. We delivered on time by focusing on the most critical functionality first and deferring less important features for later releases. This experience taught me the importance of planning, communication, and adaptability under pressure."
+    },
+    {
+      "question": "What would you do if you discovered a critical bug in production right before a major release?",
+      "category": "Behavioral",
+      "difficulty": "hard",
+      "expected_answer": "I would immediately assess the impact of the bug and communicate the situation to the product owner and relevant stakeholders. If the bug is critical and affects core functionality, I would recommend delaying the release to fix it properly. I would work with the team to develop a fix, run thorough tests, and implement automated tests to prevent recurrence. If the bug is not critical to core functionality, I would prioritize it for the next release with a clear communication plan to users. In all cases, I would document the incident and conduct a post-mortem to understand the root cause and improve our development processes to prevent similar issues in the future."
+    }
+  ],
+  "Domain-specific": [
+    {
+      "question": "How would you handle patient data privacy in a healthcare application?",
+      "category": "Domain-specific",
+      "difficulty": "easy",
+      "expected_answer": "I would implement HIPAA-compliant security measures including end-to-end encryption of patient data at rest and in transit, strict access controls with role-based permissions, audit trails for all data access, data anonymization for testing purposes, regular security audits, and employee training on patient privacy requirements. I would also ensure compliance with all relevant regulations and work with legal teams to maintain ongoing compliance."
+    },
+    {
+      "question": "What financial metrics would you track for an e-commerce platform, and why?",
+      "category": "Domain-specific",
+      "difficulty": "medium",
+      "expected_answer": "For an e-commerce platform, I would track: 1) Conversion rate - to understand how well the site converts visitors to customers, 2) Average order value - to monitor revenue trends, 3) Customer acquisition cost - to evaluate marketing efficiency, 4) Customer lifetime value - to assess long-term customer profitability, 5) Cart abandonment rate - to identify friction points in checkout, 6) Return rate - to monitor product quality and customer satisfaction, and 7) Inventory turnover - to manage stock efficiently. These metrics provide insight into business performance and guide decisions on marketing, product, and operations."
+    }
+  ],
+  "Situational": [
+    {
+      "question": "You're working on a team project and a teammate is consistently missing deadlines. How would you handle it?",
+      "category": "Situational",
+      "difficulty": "easy",
+      "expected_answer": "I would approach the teammate privately to understand the reason behind the missed deadlines. There might be personal challenges or lack of clarity in the task. I would offer support, clarify expectations, and suggest breaking the work into smaller pieces. If the issue continues, I would escalate to the team lead with specific examples and suggest a team meeting to realign on priorities and assignments."
+    },
+    {
+      "question": "Your manager asks you to implement a solution that you believe is technically flawed. What would you do?",
+      "category": "Situational",
+      "difficulty": "medium",
+      "expected_answer": "I would schedule a meeting with my manager to discuss my concerns. I would present alternative solutions with their pros and cons, backed by data or examples where possible. I would focus on business outcomes rather than technical preferences, and ask for feedback on why they favor the current approach. If the decision is still made, I would implement it professionally while documenting the concerns and potential risks for future reference."
+    },
+    {
+      "question": "You have two high-priority tasks due tomorrow and no one else can help. How would you prioritize them?",
+      "category": "Situational",
+      "difficulty": "hard",
+      "expected_answer": "I would first assess the impact of each task - which one affects more users or costs more if delayed? I would consider dependencies - if one task's output is needed for another. I would check with stakeholders if either deadline can be adjusted. If I must choose one, I'd focus on the task with higher business impact and communicate transparently with stakeholders about the trade-offs, offering a plan to address the other task as soon as possible. I'd also work efficiently by breaking tasks into smaller chunks and managing my time effectively."
+    }
+  ]
+}
